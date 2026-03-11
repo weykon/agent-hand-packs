@@ -1,0 +1,24 @@
+{
+  "name": "Ryze (流浪法师) — Chinese Voice",
+  "description": "Ryze Chinese champion select voice lines for coding events. Choose VO for session start/complete, Ban VO for input required.",
+  "version": "1.0.0",
+  "author": "weykon",
+  "source": "Community Dragon (community-owned game data)",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "choose.ogg" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "choose.ogg" }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "ban.ogg" }
+      ]
+    }
+  }
+}
